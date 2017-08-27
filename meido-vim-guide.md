@@ -3,15 +3,13 @@
 ```
 <F3> :NERDTreeToggle
 <F4> :show/hide line number
+<F5> :QuickRun
 <F7> flake8
+<F8> :GundoToggle
 <F9> :TagbarToggle
-<leader>u :GundoToggle
 <leader><space> :FixWhitespace
 <leader>z :zoom
-<leader>r quick run
-<leader>u show gundo list
 <leader>/ :no highlight
-<leader><space> :FixWhitespace
 ```
 
 YCM
@@ -28,12 +26,20 @@ comment
 <leader>cu uncomment
 ```
 
-move in window
+move between window
 ```
 map <C-j> <C-W>j
 map <C-k> <C-W>k
 map <C-h> <C-W>h
 map <C-l> <C-W>l
+```
+
+swap window positon
+```
+map <Left> <C-w>H                                                                                                                       
+map <Right> <C-w>L
+map <Up> <C-w>K
+map <Down> <C-w>J
 ```
 
 sourround
@@ -59,6 +65,25 @@ tab operation
 <leader>tm move current tab to last
 
 <leader>{1-9} jump to specific tab
+```
+
+unite
+```
+nmap ; [unite]
+nnoremap <silent> [unite]c :<C-u>Unite -toggle -auto-resize -buffer-name=file file<CR><c-u>
+nnoremap <silent> [unite]f :<C-u>Unite -toggle -auto-resize -buffer-name=file_rec file_rec/async:!<CR><c-u>
+nnoremap <silent> [unite]b :<C-u>Unite -auto-resize -buffer-name=buffers buffer<CR>                                                     
+nnoremap <silent> [unite]r :<C-u>Unite -buffer-name=recent file_mru<CR>
+nnoremap <silent> [unite]y :<C-u>Unite -buffer-name=yanks history/unite<CR>
+nnoremap <silent> [unite]l :<C-u>Unite -auto-resize -buffer-name=line line<CR>
+nnoremap <silent> [unite]/ :<C-u>Unite -no-quit -buffer-name=search grep:.<CR>
+
+imap <buffer> kjj  <plug>(unite_exit)                                                                                               
+imap <buffer> <C-w> <Plug>(unite_delete_backward_path)
+imap <buffer> <C-j> <Plug>(unite_select_next_line)
+imap <buffer> <C-k> <Plug>(unite_select_previous_line)
+imap <buffer> '     <Plug>(unite_quick_match_default_action)
+nmap <buffer> '     <Plug>(unite_quick_match_default_action)
 ```
 
 others
