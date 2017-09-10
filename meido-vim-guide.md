@@ -25,6 +25,8 @@ comment
 ```
 <leader>cc comment
 <leader>cu uncomment
+<leader>cb comment at line first 
+<leader>cA commant at line end
 ```
 
 move between window
@@ -57,7 +59,8 @@ df'  delete to ' include '
 
 easyaligin
 ```
-<leader>a
+<leader>a= align by equal sign
+<leader>a: align by colon sign
 ```
 
 multiple-cursors
