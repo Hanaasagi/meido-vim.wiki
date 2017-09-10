@@ -4,6 +4,7 @@
 <F3> :NERDTreeToggle
 <F4> :show/hide line number
 <F5> :QuickRun
+<F6> :SyntasticToggleMode
 <F7> flake8
 <F8> :GundoToggle
 <F9> :TagbarToggle
@@ -54,6 +55,18 @@ dt'  delete to ' exclude '
 df'  delete to ' include '
 ```
 
+easyaligin
+```
+<leader>a
+```
+
+multiple-cursors
+```
+<C-n>  select next
+<C-x>  skip
+<C-p>  pre
+```
+
 tab operation
 ```
 <leader>tn new tab
@@ -61,15 +74,20 @@ tab operation
 <leader>tl switch last tab
 <leader>tj move to next tab
 <leader>tk move to pre tab
+<leader>te :tabedit
 <leader>td close tab
 <leader>tm move current tab to last
+<leader>tv move tab to vsplit window
+<leader>ts move tab to split window
 
 <leader>{1-9} jump to specific tab
+
+<C-W>T move current window to a new tab
 ```
 
 unite
 ```
-nmap ; [unite]
+nmap <leader>f [unite]
 nnoremap <silent> [unite]c :<C-u>Unite -toggle -auto-resize -buffer-name=file file<CR><c-u>
 nnoremap <silent> [unite]f :<C-u>Unite -toggle -auto-resize -buffer-name=file_rec file_rec/async:!<CR><c-u>
 nnoremap <silent> [unite]b :<C-u>Unite -auto-resize -buffer-name=buffers buffer<CR>                                                     
@@ -91,7 +109,11 @@ others
 :w!! close with sudo
 - move current line to next line
 _ move current line to pre line
-<leader>q quick
+<leader>q quict
 <leader>w save
+<leader>wq save and quit
 <leader>e close quickfix window
+<leader>s open shell
+<C-l> upcase pre word
+<Space> insert space character but not move cursor
 ```
