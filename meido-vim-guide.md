@@ -120,3 +120,7 @@ _ move current line to pre line
 <C-l> upcase pre word
 <Space> insert space character but not move cursor
 ```
+```
+[[ : sections backward or to the previous '{' in the first column.
+]] : sections forward or to the next '{' in the first column. 
+```
