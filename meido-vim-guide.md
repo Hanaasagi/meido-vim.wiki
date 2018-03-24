@@ -124,3 +124,9 @@ _ move current line to pre line
 [[ : sections backward or to the previous '{' in the first column.
 ]] : sections forward or to the next '{' in the first column. 
 ```
+
+vim common operation
+
+```
+gx open URL under cursor
+```
