@@ -18,6 +18,7 @@ YCM
 ```
 <C-j> select next
 <C-k> select pre
+<C-p> force semantic completion
 <leader>jd :YcmCompleter GoToDefinitionElseDeclaration
 ```
 
